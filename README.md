@@ -28,9 +28,6 @@ OLL & PLL Trainer is a Windows desktop app for practicing last-layer recognition
 
 Download the latest Windows installer or portable `.exe` from the project's [GitHub Releases](../../releases) page. Run the installer, or launch the portable executable directly.
 
-
-### Note : This project is vibecoded, if you like the tool star the repo, if you want to contribute just keep in mind it's a vibecoded application
-
 ## Run from source
 
 Install a current version of Node.js, then run these commands from the project folder:
@@ -53,6 +50,9 @@ Build output is written to `release/`. The development command runs the Vite app
 Use **Export JSON** to download the current algorithm database as `last-layer-algorithms.json`. Use **Import JSON** to load a compatible JSON array containing case IDs, types (`OLL` or `PLL`), names, categories, solution algorithms, and setup algorithms. Algorithms are checked as cube notation on import and when saved in the editor. When editing a solution, its inverse is used to update the setup scramble automatically; the setup can also be adjusted manually.
 
 The app stores the case database, selected cases, theme, and practice stats in the browser's local storage within the app. This data remains on the local device and is separate from the exported JSON file. Export a copy if you want to back up or move your edited algorithms.
+
+
+### Note : This project is vibecoded, if you like the tool star the repo, if you want to contribute just keep in mind it's a vibecoded application
 
 ## License
 
