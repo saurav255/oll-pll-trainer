@@ -2,7 +2,7 @@
 
 OLL & PLL Trainer is a Windows desktop app for practicing last-layer recognition on a 3×3 cube. It presents a setup scramble from a solved cube while keeping the case and solution hidden, so you can focus on recognizing the pattern before revealing the answer.
 
-# Note : This project is vibecoded, if you like the tool star the repo, if you want to contribute just keep in mind it's a vibecoded application
+### Note : This project is vibecoded, if you like the tool star the repo, if you want to contribute just keep in mind it's a vibecoded application
 
 ## Features
 
