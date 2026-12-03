@@ -5,11 +5,23 @@ OLL & PLL Trainer is a Windows desktop app for practicing last-layer recognition
 ## Features
 
 - Practice the standard 57 OLL and 21 PLL cases, choosing which cases to include in a session.
+
+  ![Case selection library menu](docs/screenshots/Menu.png)
+
 - Start each round with a setup scramble derived from the case algorithm and keep the case details hidden until you reveal them.
+
+  ![Blind recognition with the setup scramble and hidden solution](docs/screenshots/Solve.png)
+
 - Edit algorithms in the app and import or export the case database as JSON.
 - View 2D case previews: OLL diagrams highlight the yellow top face, while PLL diagrams show colored pieces and permutation arrows.
+
+  ![Revealed solution, 2D case pattern, and playback controls](docs/screenshots/Solution.png)
+
 - Enable optional random AUF (`U`, `U'`, or `U2`) during practice.
 - Review the solution in a 3D `TwistyPlayer` cube with Play / Restart, speed control, and step-by-step move controls.
+
+  ![3D cube move visualizer](docs/screenshots/3dvisualizer.png)
+
 - Choose a light or dark theme. Case data, selected cases, theme, and practice stats are saved locally in the app.
 
 ## Download for Windows
